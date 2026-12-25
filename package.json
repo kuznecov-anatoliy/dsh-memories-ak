@@ -2,9 +2,30 @@
   "name": "@local/dsh-memories",
   "version": "0.2.0",
   "private": true,
-  "description": "Persistent session memory for DeepSeek Harness: message archive, decision board, recall and read-only SQL.",
+  "description": "Persistent session memory for DeepSeek Harness: one-to-one named memory sessions, SQLite/FTS5 archive, agent-owned MEMORY_*.md dashboards, and guarded read-only SQL.",
   "type": "module",
   "main": "index.js",
+  "license": "MIT",
+  "author": "kuznecov-anatoliy",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kuznecov-anatoliy/dsh-memories-ak.git"
+  },
+  "homepage": "https://github.com/kuznecov-anatoliy/dsh-memories-ak#readme",
+  "bugs": {
+    "url": "https://github.com/kuznecov-anatoliy/dsh-memories-ak/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "memory",
+    "persistent-memory",
+    "session-memory",
+    "sqlite",
+    "fts5",
+    "ai-agents"
+  ],
   "scripts": {
     "test": "node --test"
   },
@@ -20,7 +41,12 @@
     "cordis.patch.yml",
     "locale/*.json",
     "README.md",
+    "FAQ.md",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "CODE_OF_CONDUCT.md",
     "CHANGELOG.md",
+    "LICENSE",
     "icon.svg"
   ],
   "dsh": {
