@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session memories",
+    "description": "Persistent memory for each session: archives messages in SQLite, keeps a decision board and open problems, and adds a memories tool for state, recall and read-only SQL."
+  }
+}

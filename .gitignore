@@ -1,0 +1,7 @@
+node_modules/
+MEMORIES/
+MEMORY_*.md
+*.db
+*.db-wal
+*.db-shm
+*.log
