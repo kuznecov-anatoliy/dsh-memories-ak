@@ -87,7 +87,7 @@ Only `text` content parts are archived. Reasoning blocks, images, attachments an
 
 ### Requirements
 
-- DeepSeek Harness with plugin bundle support (tested with DSH **0.3.0-rc.4** desktop profile).
+- DeepSeek Harness with plugin bundle support (tested with DSH **0.3.0-rc.4** and verified running on **0.3.0-rc.5**; supported range `>=0.3.0-rc.4 <0.4.0-0`).
 - Node.js **24.x** with the built-in `node:sqlite` module (tested with Node **24.16.0**). DSH ships a compatible runtime.
 - No npm dependencies, no build step, no native addons.
 
@@ -103,7 +103,7 @@ Only `text` content parts are archived. Reasoning blocks, images, attachments an
    - in the desktop app: open **Plugins → Add plugin** and select the `dsh-memories` directory; or
    - from an agent session with the plugin manager: `plugin_manager` → `install_bundle` with the absolute path to the directory.
 
-   The package name inside the bundle is `@local/dsh-memories`; its `cordis.patch.yml` inserts the `dsh-memories` plugin row.
+   The package name inside the bundle is `dsh-memories-ak`; its `cordis.patch.yml` inserts the `dsh-memories` plugin row. The unscoped `dsh-memories` name on npm belongs to an unrelated project, so this package uses the `-ak` suffix.
 
 3. Confirm that the `dsh-memories` plugin row is present and enabled. Start a **new session** in the workspace where memory should live.
 
@@ -540,7 +540,7 @@ dsh-memories/
 ├── .gitignore, .gitattributes
 ├── index.js                 DSH bundle entry
 ├── cordis.patch.yml         bundle patch
-├── package.json             @local/dsh-memories, version 0.2.0
+├── package.json             dsh-memories-ak, version 0.2.0
 ├── src/
 │   ├── store.js             SQLite store, search, guard, migrations
 │   ├── session-select.js    SESSION-SELECT state machine

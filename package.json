@@ -1,12 +1,19 @@
 {
-  "name": "@local/dsh-memories",
+  "name": "dsh-memories-ak",
   "version": "0.2.0",
-  "private": true,
   "description": "Persistent session memory for DeepSeek Harness: one-to-one named memory sessions, SQLite/FTS5 archive, agent-owned MEMORY_*.md dashboards, and guarded read-only SQL.",
   "type": "module",
   "main": "index.js",
   "license": "MIT",
   "author": "kuznecov-anatoliy",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "engines": {
+    "node": ">=24.0.0",
+    "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/kuznecov-anatoliy/dsh-memories-ak.git"

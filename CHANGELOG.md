@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to `dsh-memories` are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
+All notable changes to `dsh-memories-ak` are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
 ## [0.2.0] — 2026-12-25
 
@@ -8,7 +8,7 @@ First public release (prepared and validated on 2026-12-19; published on GitHub 
 
 ### Added
 
-- DeepSeek Harness bundle `@local/dsh-memories` with a native SQLite storage layer (`node:sqlite`, WAL mode, FTS5) and zero external runtime dependencies.
+- DeepSeek Harness bundle `dsh-memories-ak` with a native SQLite storage layer (`node:sqlite`, WAL mode, FTS5) and zero external runtime dependencies.
 - Port of the `opencode-memories` architecture: injected `MEMORY_RULES`, `[SESSION-SELECT]` with the `ask_user_question` quiz, agent-owned `MEMORIES/MEMORY_<name>.md` dashboards, buffered messages while a memory is being selected, and a sticky post-compaction reminder to re-read the memory file in full.
 - The `memories` tool with 16 commands: `state`, `list`, `add-decision`, `resolve-decision`, `add-problem`, `close-problem`, `rename`, `new`, `attach`, `switch`, `detach`, `skip`, `delete`, `search`, `sql`, `cleanup`.
 - Direct unbound-session commands `/attach "<name>"`, `/new "<name>"`, `/continue`, `/cancel`, `/skip` and the `@MEMORIES/MEMORY_<name>.md` attach shortcut.
